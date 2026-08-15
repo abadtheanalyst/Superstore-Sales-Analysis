@@ -19,9 +19,9 @@ The underlying dataset consists of **5,000 customer transactions** capturing key
 ---
 
 # Repository Files
-- **`Superstore_Sales_Analysis.xlsx`** – Excel workbench containing raw data, cleaned datasets, Pivot Tables, and interactive dashboard charts.
-- **`Superstore_Sales_Summary_Report.pdf`** – Executive summary report outlining key performance indicators (KPIs), detailed analytical findings, and strategic business recommendations.
-- **`dashboard.png`** – Visual preview of the Excel dashboard interface.
+- **`Superstore_sales_Analysis.xlsx`** – Excel workbench containing raw data, cleaned datasets, Pivot Tables, and interactive dashboard charts.
+- **`Superstore sales Analysis-Summmary.pdf`** – Executive summary report outlining key performance indicators (KPIs), detailed analytical findings, and strategic business recommendations.
+- **`Dashboard.png`** – Visual preview of the Excel dashboard interface.
 
 ---
 
